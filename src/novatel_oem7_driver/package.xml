@@ -14,7 +14,9 @@
 
   <buildtool_depend>catkin</buildtool_depend>
   
-  <depend>boost</depend>
+  <build_depend>boost</build_depend>
+  <build_export_depend>boost</build_export_depend>
+
   <depend>nodelet</depend>
   <depend>roscpp</depend>
   <depend>gps_common</depend>
